@@ -58,7 +58,7 @@ mimalloc = { version = "0.1", optional = true }
 tokio = { version = "1", features = ["net", "sync", "test-util", "time"] }
 aws-smithy-runtime = { version = "1", features = ["test-util"] }
 http = "1"
-testcontainers = "0.28"
+testcontainers = "0.29"
 assert_cmd = "2"
 predicates = "3"
 
